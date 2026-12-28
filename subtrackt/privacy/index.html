@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subtrackt privacy policy</title>
+<meta name="description" content="What the Subtrackt app reads, what it keeps on your phone and how to delete it.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+<style>
+:root { color-scheme: light dark; --page: #fff; --text: #09090b; --muted: #55555d; --green: #047857; --thread: #e4e4e7; }
+@media (prefers-color-scheme: dark) { :root { --page: #09090b; --text: #fafafa; --muted: #a9a9b2; --green: #34d399; --thread: #2c2c31; } }
+body { margin: 0; background: var(--page); color: var(--muted); font: 1.0625rem/1.65 Inter, system-ui, sans-serif; overflow-wrap: break-word; }
+main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.25rem 6rem; }
+h1, h2, strong { color: var(--text); }
+h1 { font-size: clamp(2rem, 8vw, 2.75rem); line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; margin: 0 0 .75rem; }
+h2 { font-size: 1.375rem; line-height: 1.3; letter-spacing: -.02em; margin: 3rem 0 .5rem; }
+p { margin: 0 0 1rem; }
+ul { list-style: none; margin: 0 0 1rem; padding: 0; }
+li { position: relative; padding: 0 0 .875rem 1.75rem; }
+li::before { content: ""; position: absolute; left: .25rem; top: .6em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--green); }
+li:not(:last-child)::after { content: ""; position: absolute; left: .4375rem; top: calc(.6em + .75rem); bottom: calc(-.6em + .25rem); width: .125rem; background: var(--thread); }
+a { color: var(--green); text-underline-offset: .2em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Subtrackt privacy policy</h1>
+<p>Last updated: 28 December 2026</p>
+<p>Subtrackt is an Android app that tracks subscriptions, made by Nitin Ranganath. This policy covers the app with the ID com.nitinranganath.subtrackt. The app has no accounts, server, ads or analytics. The developer does not receive any of your data, and the app does not share it with anyone.</p>
+<h2>What the app stores</h2>
+<p>The subscriptions you add, with their prices, dates and notes, and your settings are stored on your phone. If you put a photo on a subscription, the app keeps a small copy of that photo and sees no others. If you have Android backup turned on, Android includes them in the backup in your own Google account.</p>
+<h2>Finding subscriptions for you</h2>
+<p>The app can look for subscriptions in places you choose. Each one is off until you turn it on, and the app works without them.</p>
+<ul>
+<li><strong>Bank texts.</strong> The app reads the texts in your inbox from the last 13 months, and new texts as they arrive, also when the app is closed. It cannot send texts.</li>
+<li><strong>Notifications.</strong> The app reads notifications from other apps as they arrive, also when the app is closed. It ignores chats.</li>
+<li><strong>Gmail.</strong> The app searches your Gmail for messages from the last 13 months whose subject looks like a receipt or a renewal, and checks for new ones about once a day. It has read access only. Messages go from Google straight to your phone. This source may not be available in your version of the app.</li>
+</ul>
+<p>Messages are read on your phone. For a payment, the app keeps who was paid, how much, when, and a short excerpt with account numbers, balances and email addresses hidden. It keeps nothing from any other message. These records are not sent anywhere, are left out of Android backups, and are deleted when they are 26 months old. You can read all of them in the app as a report, and share that report if you want help with something that was found wrongly. It has the names and amounts of your payments and the same short excerpts.</p>
+<p>Subtrackt's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Motion sensor</h2>
+<p>While a pile of coins is on screen, the app reads the motion sensor so the coins can follow the tilt of your phone. It does not store the readings.</p>
+<h2>When the app goes online</h2>
+<ul>
+<li>About once a day it downloads exchange rates from open.er-api.com. The request contains nothing about you or your subscriptions. Like any web request, it shows your IP address to that service.</li>
+<li>If you connect Gmail, it contacts Google.</li>
+<li>If you import subscriptions with their own image links, it downloads those images from the addresses in the file.</li>
+</ul>
+<h2>How your data is protected</h2>
+<p>Your data sits in the app's private storage, which Android keeps other apps out of. Everything the app downloads comes over an encrypted connection (HTTPS). The app never uploads your subscriptions or anything from your messages.</p>
+<h2>Deleting your data</h2>
+<ul>
+<li>Turning off a source deletes the payments found through it.</li>
+<li>A subscription you delete disappears at once and is erased from the phone within about a month.</li>
+<li>"Delete everything" in Settings erases your subscriptions and all payments the app found.</li>
+<li>Uninstalling the app removes everything on the phone. You can remove the Android backup in your Google account settings.</li>
+<li>You can take back Gmail access at any time in the app or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+</ul>
+<h2>Contact</h2>
+<p>Write to <a href="mailto:nitinranganath@gmail.com">nitinranganath@gmail.com</a> with questions about this policy or your data. If the policy changes, the new version and its date will appear on this page.</p>
+</main>
+</body>
+</html>
